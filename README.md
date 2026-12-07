@@ -1,6 +1,6 @@
 # Hi, I'm Ruxin Mo 👋
 
-** Indie Game Developer · Product Enthusiast**
+**Indie Game Developer · Product Enthusiast**
 
 一名对产品、技术与创造充满热情的大学生开发者。
 
